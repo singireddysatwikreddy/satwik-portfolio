@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Satwik Reddy — Developer Portfolio</title>
+  <meta name="description" content="Portfolio website of Singireddy Satwik Reddy, Full Stack Developer" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .navbar-brand { font-weight: bold; }
+    .hero { padding: 6rem 0; text-align: center; background: #f8f9fa; }
+    .hero h1 { font-weight: bold; color: #383647; }
+    .section-title { font-weight: bold; margin-bottom: 1.5rem; }
+    .project-card { transition: transform 0.2s ease; }
+    .project-card:hover { transform: scale(1.03); }
+    footer { background: #f8f9fa; padding: 1rem 0; text-align: center; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Satwik Reddy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <h1>Hi, I'm Singireddy Satwik Reddy</h1>
+    <p class="lead">B.Tech Graduate | Full Stack Developer | Cloud & ML Enthusiast</p>
+    <a href="#projects" class="btn btn-primary btn-lg">View My Work</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-5">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <p>Recent B.Tech graduate in Electronics and Computer Engineering (SNIST, Hyderabad). Proficient in full‑stack development, cloud computing, and machine learning. Passionate about building secure and scalable software solutions. I’ve interned in Python programming and AI/ML (AWS) and worked on projects involving satellite image detection, authentication systems, and databases.</p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title">Skills</h2>
+    <ul>
+      <li>Programming: Java, Python, C#, SQL, JavaScript, HTML, CSS</li>
+      <li>Frameworks & Tools: React, REST APIs, AWS, Git, Tableau, Excel</li>
+      <li>Core Concepts: OOP, Data Structures, Cloud Computing, Cybersecurity</li>
+      <li>Soft Skills: Problem Solving, Teamwork, Leadership, Communication</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-5">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">CA‑YOLO: Satellite Image Detection</h5>
+            <p class="card-text">YOLOv5 and R-CNN model to detect objects in satellite images, optimized for accuracy and speed.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Three‑Level Authentication System</h5>
+            <p class="card-text">Secure login system using multi-factor authentication with role-based access control.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Cricket Management System – SQL</h5>
+            <p class="card-text">Relational database with match data and stats, generating reports using SQL queries.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">All About India Website</h5>
+            <p class="card-text">Responsive website showcasing Indian festivals, languages, and heritage with HTML, CSS, JS.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Electricity Bill Calculator – Python</h5>
+            <p class="card-text">CLI tool to calculate bills with tiered pricing using modular, reusable functions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title">Contact</h2>
+    <p><i class="bi bi-envelope"></i> <a href="mailto:satwiksingireddy@gmail.com">satwiksingireddy@gmail.com</a></p>
+    <p><i class="bi bi-phone"></i> +91-8106116504</p>
+    <p><i class="bi bi-linkedin"></i> <a href="https://linkedin.com/in/singireddy-satwik-reddy" target="_blank">linkedin.com/in/singireddy-satwik-reddy</a></p>
+    <p><i class="bi bi-geo-alt"></i> Hyderabad, Telangana</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> Singireddy Satwik Reddy. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
